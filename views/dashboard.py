@@ -190,7 +190,7 @@ def render_dashboard() -> None:
         )
         st.plotly_chart(
             _dark_layout(fig),
-            use_container_width=True,
+            width="stretch",
             config={"displayModeBar": False},
         )
 
@@ -219,7 +219,7 @@ def render_dashboard() -> None:
         )
         st.plotly_chart(
             _dark_layout(line),
-            use_container_width=True,
+            width="stretch",
             config={"displayModeBar": False},
         )
 

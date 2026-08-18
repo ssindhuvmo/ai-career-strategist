@@ -34,10 +34,10 @@ def render_roadmap() -> None:
 
     export_l, export_r, _ = st.columns([1.1, 1.1, 1.8])
     with export_l:
-        if st.button("Download PDF Roadmap", use_container_width=True):
+        if st.button("Download PDF Roadmap", width="stretch"):
             st.info("PDF export will be available in a later release. Your roadmap is saved in session for now.")
     with export_r:
-        if st.button("Export Progress Report", use_container_width=True):
+        if st.button("Export Progress Report", width="stretch"):
             st.info("Progress report export is a placeholder in this MVP. Completion is tracked live in session state.")
 
     for month in roadmap.get("months", []):

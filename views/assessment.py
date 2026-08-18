@@ -291,13 +291,13 @@ def render_assessment() -> None:
                 if st.button(
                     "Generate Career Strategy",
                     type="primary",
-                    use_container_width=True,
+                    width="stretch",
                 ):
                     st.session_state.assessment_complete = True
                     set_page("dashboard")
                     st.rerun()
             with retake:
-                if st.button("Retake Assessment", use_container_width=True):
+                if st.button("Retake Assessment", width="stretch"):
                     reset_assessment()
                     st.rerun()
 

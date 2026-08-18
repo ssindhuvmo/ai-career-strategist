@@ -54,12 +54,12 @@ def render_home() -> None:
 
     _, col_primary, col_secondary, _ = st.columns([1.2, 1.4, 1.4, 1.2])
     with col_primary:
-        if st.button("Start Assessment", type="primary", use_container_width=True):
+        if st.button("Start Assessment", type="primary", width="stretch"):
             reset_assessment()
             set_page("assessment")
             st.rerun()
     with col_secondary:
-        if st.button("View Sample Roadmap", type="secondary", use_container_width=True):
+        if st.button("View Sample Roadmap", type="secondary", width="stretch"):
             load_sample_into_session()
             set_page("roadmap")
             st.rerun()
@@ -76,7 +76,7 @@ def render_home() -> None:
         if st.button(
             "Start My AI Transition",
             type="primary",
-            use_container_width=True,
+            width="stretch",
             key="cta_start_transition",
         ):
             reset_assessment()

@@ -39,7 +39,7 @@ def render_sidebar() -> None:
             if st.button(
                 label,
                 key=f"nav_{key}",
-                use_container_width=True,
+                width="stretch",
                 type="primary" if is_active else "secondary",
             ):
                 if not is_active:
