@@ -1,0 +1,125 @@
+{
+  "next_milestone": {
+    "title": "Build Production RAG System",
+    "estimated_effort_hours": 12,
+    "priority": "High"
+  },
+  "months": [
+    {
+      "id": 1,
+      "title": "AI Foundations",
+      "status": "Completed",
+      "estimated_hours": 16,
+      "difficulty": "Beginner",
+      "resources": 4,
+      "learning_outcome": "Rebuild core Python, statistics, and ML fluency for AI engineering work.",
+      "resource_list": [
+        "Python for Data Science crash course",
+        "Intro to Probability & Statistics",
+        "Hands-On Machine Learning (selected chapters)",
+        "scikit-learn mini project"
+      ],
+      "tasks": [
+        {"id": "m1_t1", "title": "Python Refresher", "done": true},
+        {"id": "m1_t2", "title": "Statistics Basics", "done": true},
+        {"id": "m1_t3", "title": "ML Fundamentals", "done": true}
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Core AI Concepts",
+      "status": "In Progress",
+      "estimated_hours": 18,
+      "difficulty": "Intermediate",
+      "resources": 3,
+      "learning_outcome": "Explain neural networks, transformers, and attention with working mental models.",
+      "resource_list": [
+        "Neural Networks from Scratch (selected labs)",
+        "Illustrated Transformer walkthrough",
+        "Attention mechanism notebook"
+      ],
+      "tasks": [
+        {"id": "m2_t1", "title": "Neural Networks", "done": true},
+        {"id": "m2_t2", "title": "Transformers", "done": false},
+        {"id": "m2_t3", "title": "Attention", "done": false}
+      ]
+    },
+    {
+      "id": 3,
+      "title": "LLM Engineering",
+      "status": "Pending",
+      "estimated_hours": 20,
+      "difficulty": "Intermediate",
+      "resources": 4,
+      "learning_outcome": "Ship reliable LLM features using prompts, embeddings, and vector search.",
+      "resource_list": [
+        "Prompt engineering playbook",
+        "OpenAI embeddings cookbook",
+        "Vector database fundamentals",
+        "Structured output lab"
+      ],
+      "tasks": [
+        {"id": "m3_t1", "title": "Prompt Engineering", "done": false},
+        {"id": "m3_t2", "title": "Embeddings", "done": false},
+        {"id": "m3_t3", "title": "Vector Databases", "done": false}
+      ]
+    },
+    {
+      "id": 4,
+      "title": "RAG Systems",
+      "status": "Pending",
+      "estimated_hours": 20,
+      "difficulty": "Intermediate",
+      "resources": 3,
+      "learning_outcome": "Build production-grade retrieval applications.",
+      "resource_list": [
+        "Retrieval concepts primer",
+        "LangChain RAG tutorial",
+        "End-to-end RAG project brief"
+      ],
+      "tasks": [
+        {"id": "m4_t1", "title": "Retrieval Concepts", "done": false},
+        {"id": "m4_t2", "title": "LangChain", "done": false},
+        {"id": "m4_t3", "title": "RAG Project", "done": false}
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Agent Systems",
+      "status": "Pending",
+      "estimated_hours": 22,
+      "difficulty": "Advanced",
+      "resources": 3,
+      "learning_outcome": "Orchestrate multi-agent systems and measure quality with evaluation frameworks.",
+      "resource_list": [
+        "LangGraph essentials",
+        "Multi-agent design patterns",
+        "LLM evaluation frameworks guide"
+      ],
+      "tasks": [
+        {"id": "m5_t1", "title": "LangGraph", "done": false},
+        {"id": "m5_t2", "title": "Multi-Agent Design", "done": false},
+        {"id": "m5_t3", "title": "Evaluation Frameworks", "done": false}
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Capstone & Career Transition",
+      "status": "Pending",
+      "estimated_hours": 24,
+      "difficulty": "Advanced",
+      "resources": 3,
+      "learning_outcome": "Package a portfolio-ready capstone and interview narrative for the target AI role.",
+      "resource_list": [
+        "Capstone project specification",
+        "AI portfolio case-study template",
+        "AI interview question bank"
+      ],
+      "tasks": [
+        {"id": "m6_t1", "title": "Capstone Project", "done": false},
+        {"id": "m6_t2", "title": "Portfolio Creation", "done": false},
+        {"id": "m6_t3", "title": "Interview Preparation", "done": false}
+      ]
+    }
+  ]
+}
