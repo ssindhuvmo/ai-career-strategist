@@ -1,0 +1,66 @@
+{
+  "current_skills": [
+    {"name": "Python", "level": 85},
+    {"name": "Cloud", "level": 80},
+    {"name": "Architecture", "level": 95},
+    {"name": "Leadership", "level": 90},
+    {"name": "SQL", "level": 75}
+  ],
+  "missing_skills": [
+    {"name": "Prompt Engineering", "level": 40},
+    {"name": "RAG", "level": 25},
+    {"name": "Agent Systems", "level": 15},
+    {"name": "Fine Tuning", "level": 10},
+    {"name": "Evaluation", "level": 20},
+    {"name": "LLMOps", "level": 18}
+  ],
+  "comparison": [
+    {"skill": "Python", "current": 85, "required": 90},
+    {"skill": "Cloud", "current": 80, "required": 75},
+    {"skill": "Architecture", "current": 95, "required": 80},
+    {"skill": "Leadership", "current": 90, "required": 70},
+    {"skill": "SQL", "current": 75, "required": 70},
+    {"skill": "Prompt Engineering", "current": 40, "required": 85},
+    {"skill": "RAG", "current": 25, "required": 90},
+    {"skill": "Agent Systems", "current": 15, "required": 80},
+    {"skill": "Fine Tuning", "current": 10, "required": 70},
+    {"skill": "Evaluation", "current": 20, "required": 75},
+    {"skill": "LLMOps", "current": 18, "required": 80}
+  ],
+  "radar": {
+    "categories": [
+      "Programming",
+      "AI Fundamentals",
+      "Cloud",
+      "Architecture",
+      "Data Engineering",
+      "Leadership"
+    ],
+    "current": [82, 34, 80, 94, 62, 88],
+    "target": [90, 88, 82, 85, 78, 80]
+  },
+  "progress_trend": {
+    "months": ["Month 1", "Month 2", "Month 3", "Month 4", "Month 5", "Month 6"],
+    "values": [8, 22, 36, 51, 68, 85]
+  },
+  "gap_summary": "You possess strong enterprise architecture and cloud expertise. The largest gaps are in practical AI engineering, RAG implementation, agent orchestration, and evaluation frameworks.",
+  "top_strength": "Enterprise Architecture",
+  "top_skill_gap": "RAG Systems",
+  "focus_areas": [
+    {
+      "title": "RAG Systems",
+      "description": "Master retrieval, embeddings, and production-grade RAG architectures.",
+      "priority": "High"
+    },
+    {
+      "title": "Agentic AI",
+      "description": "Design multi-agent workflows with LangGraph and evaluation loops.",
+      "priority": "High"
+    },
+    {
+      "title": "LLMOps",
+      "description": "Operationalize models with monitoring, evaluation, and deployment pipelines.",
+      "priority": "Medium"
+    }
+  ]
+}
